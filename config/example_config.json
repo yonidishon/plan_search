@@ -1,0 +1,22 @@
+{
+  "search": {
+    "search_string": "376",
+    "date_from": "2020-01-01",
+    "date_to": "2024-12-31",
+    "committee_types": ["הועדה המקומית", "ועדת משנה"],
+    "output_file": "./results.csv",
+    "output_format": "excel",
+    "context_chars": 200,
+    "max_workers": 3,
+    "headless": false
+  },
+  "scraper": {
+    "base_url": "https://hof.bartech-net.co.il/SearchMeetings",
+    "timeout": 30,
+    "browser": "chrome"
+  },
+  "pdf": {
+    "use_ocr": true,
+    "ocr_language": "heb"
+  }
+}
